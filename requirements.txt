@@ -1,0 +1,14 @@
+pandas
+numpy
+faker
+sqlalchemy
+psycopg2-binary
+python-dotenv
+fastapi
+uvicorn
+streamlit
+plotly
+matplotlib
+scikit-learn
+jupyter
+pytest  
