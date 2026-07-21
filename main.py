@@ -1,1 +1,0 @@
-# GrowthPulse-AI — Entry Point
